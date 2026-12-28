@@ -34,7 +34,7 @@ DESIGN_VARIANCE 6 / MOTION_INTENSITY 4 / VISUAL_DENSITY 4. 고정 지리와 입�
 - B 코스 중심: 설정 패널을 접고 실제 계산된 코스의 구간을 하단에서 선택해 그 구간부터 여행.
 - C 사진 중심: 출처 확인 월영교/하회마을/안동역 사진을 고르고 지도·실사진으로 이동.
 
-시안 주소: `http://localhost:4174/design-preview/index.html`. 공개 시안: `https://andong-atlas-production.up.railway.app/design-preview/index.html`. 사용자 선택 전 본 앱에는 시각 개편을 적용하지 않는다. 최종 접근성·성능·모바일 완성 검수는 선택된 방향을 본 앱에 통합하는 단계에서 진행한다. 스킬의 랜딩페이지 전용 체크를 제품 앱에 무리하게 적용하지 않는다.
+시안 주소: `http://localhost:4174/design-preview/index.html`. 공개 시안: `https://yunseo-mac-paperclip.tail425c97.ts.net:10000/design-preview/index.html`. 사용자 선택 전 본 앱에는 시각 개편을 적용하지 않는다. 최종 접근성·성능·모바일 완성 검수는 선택된 방향을 본 앱에 통합하는 단계에서 진행한다. 스킬의 랜딩페이지 전용 체크를 제품 앱에 무리하게 적용하지 않는다.
 
 시안 확인: 인앱 브라우저 1280×720에서 A/B/C 전환, A의 하단 고정 여행 시작, B의 식당 구간 선택→실제 여행 시작, C의 하회마을 선택→실제 사진 대화상자 연결을 확인했다. 기존 본 화면은 재디자인 파일을 가져오지 않는다.
 

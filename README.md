@@ -4,7 +4,7 @@
 
 안동의 지형·건물·관광 정보를 3D 지도에서 살펴보고, 찜닭골목에서 식사·영수증 인증·전통 체험·이동·월영교·야간 팝업을 직접 조작하는 웹 프로토타입입니다. 한국관광 데이터랩 활용 경진대회 「안동 이어드림」 기획을 체험 가능한 형태로 구현했습니다.
 
-**[3D 지도 열기](https://andong-atlas-production.up.railway.app/?layout=atlas)** · **[1인칭 여행 시작](https://andong-atlas-production.up.railway.app/?experience=relay)** · **[야간 팝업 바로 체험](https://andong-atlas-production.up.railway.app/?experience=relay&visit=popup&at=popup)**
+**[3D 지도 열기](https://yunseo-mac-paperclip.tail425c97.ts.net:10000/?layout=atlas)** · **[1인칭 여행 시작](https://yunseo-mac-paperclip.tail425c97.ts.net:10000/?experience=relay)** · **[야간 팝업 바로 체험](https://yunseo-mac-paperclip.tail425c97.ts.net:10000/?experience=relay&visit=popup&at=popup)**
 
 [![사이트 소개 미리보기 · 클릭하면 76초 영상으로 이동](docs/media/overview-preview.gif)](docs/media/andong-overview.mp4)
 
@@ -222,7 +222,7 @@ docker build -t andong-atlas .
 docker run --rm -p 8080:8080 andong-atlas
 ```
 
-현재 공개 서비스는 Railway에 배포되어 있습니다. 이 저장소 루트가 곧 배포 범위입니다.
+현재 공개 서비스는 개인 서버(맥미니)에서 운영합니다. 이 저장소 루트가 곧 배포 범위입니다.
 
 ## 구성
 

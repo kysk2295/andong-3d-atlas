@@ -27,7 +27,7 @@
 
 MP4는 앞부분부터 재생할 수 있도록 fast-start 정보를 포함합니다. README의 GIF는 사이트 소개 중 6초를 추출한 무음 미리보기입니다. MP4를 열었을 때 바로 재생되지 않으면 다운로드 링크를 이용하세요.
 
-영상은 제작 당시 화면입니다. 이후 v1.30에서 추가된 방문객·정류장 차량·골목 출구 수정은 [현재 실행 사이트](https://andong-atlas-production.up.railway.app/?experience=relay)와 [최신 실행 화면](../README.md#실행-화면--v130)에서 확인할 수 있습니다.
+영상은 제작 당시 화면입니다. 이후 v1.30에서 추가된 방문객·정류장 차량·골목 출구 수정은 [현재 실행 사이트](https://yunseo-mac-paperclip.tail425c97.ts.net:10000/?experience=relay)와 [최신 실행 화면](../README.md#실행-화면--v130)에서 확인할 수 있습니다.
 
 ## 제작 기록과 출처
 
